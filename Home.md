@@ -8,5 +8,6 @@
 3. Aplicación:
 > [webPage](https://github.com/BI-G15/Proyecto1-2/tree/main/web/webPage)
 3. Documento:
+> [Proyecto1-2.pdf](https://github.com/BI-G15/Proyecto1-2/blob/main/Proyecto1-2.pdf)
 4. Presentación:
 5. Video:
