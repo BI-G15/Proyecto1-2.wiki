@@ -10,4 +10,6 @@
 3. Documento:
 > [Proyecto1-2.pdf](https://github.com/BI-G15/Proyecto1-2/blob/main/Proyecto1-2.pdf)
 4. Presentación:
+> [presentacion.pptx](https://uniandes-my.sharepoint.com/:p:/g/personal/je_vergara_uniandes_edu_co/EQMl02_fOANOpc0tQ9VdELEBXDCbVgkhVg2ZiQq5fGbEnw?e=SpFNpb)
 5. Video:
+> [video](https://youtu.be/wHi6nCkUXQ8)
